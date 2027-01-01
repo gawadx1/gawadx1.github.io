@@ -146,15 +146,15 @@ export default function App() {
           </nav>
 
           <div className="nav-actions">
-            <button
-              type="button"
+            <a
+              href={PROFILE.cvUrl}
+              download="Abdullah-AbdalGawad-CV.pdf"
               className="icon-btn"
-              onClick={() => window.print()}
-              title="Print or save PDF CV"
+              title="Download CV PDF"
             >
               <FileText size={13} strokeWidth={1.8} />
               <span>Save CV</span>
-            </button>
+            </a>
             <button
               type="button"
               className="icon-btn"
